@@ -9,6 +9,9 @@ and this project adheres to customized Semantic Versioning e.g.: `verawood-rg.1`
 [Unreleased]
 ************
 
+[release/verawood-rg.1] - 2026-12-08
+************************************
+
 Changed:
 ========
 * Rebased onto ``release/verawood.2``
